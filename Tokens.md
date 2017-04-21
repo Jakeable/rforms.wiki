@@ -9,3 +9,4 @@ Tokens are placeholders that will be replaced with things like the username of t
 |`{combined_karma}`||
 |`{is_verified}`|Whether or not the user has a verified email address|
 |`{is_mod}`|Whether or not the user moderates any subreddits|
+|`{response}`|The user's form response (only available for the response body setting)|
