@@ -4,7 +4,7 @@ The destination is where the form response should be posted. This guide shows ho
 |Form destination|Format|
 |:--|:--|
 |Subreddit (post)|`/r/{subreddit}`|
-|Subreddit (comment)|`#{subreddit}`|
+|Subreddit (modmail)|`#{subreddit}`|
 |Comment reply to a post|`t3_{parent_link_id}`|
 |Comment reply to another comment|`t1_{parent_comment_id}`|
 |Reply to an existing message chain|`t4_{message_id}`|
