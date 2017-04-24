@@ -53,7 +53,7 @@ This would create a multiple choice question. It requires a response between 10-
         "Purple",
         "Yellow",
         "Red",
-        "Blue
+        "Blue"
     ],
     "validators":{
        "min":1,
