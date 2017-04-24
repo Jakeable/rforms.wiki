@@ -100,7 +100,7 @@ The form information to be submitted to reddit.
 
 This setting supports tokens. See [this wikipage](https://github.com/Jakeable/rforms/wiki/Tokens) for details.
 
---
+---
 
 ## Message User
 
