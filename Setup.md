@@ -121,6 +121,7 @@ This script is necessary for two reasons:
 
 You have now completed setup! Feel free to browse these pages for details on how to configure this app:
 
-- coming soon
+- [A guide to configuring the settings](https://github.com/Jakeable/rforms/wiki/Settings)
+- [How to define questions](https://github.com/Jakeable/rforms/wiki/Questions)
 
 
