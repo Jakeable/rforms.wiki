@@ -34,7 +34,7 @@ This would create a short-response question. It requires a response between 10-1
     "text":"What is your favorite subreddit?",
     "type":"text",
     "priority":1,
-    "validators":
+    "validators":{
        "min":10,
        "max":1000,
        "required":true
@@ -55,7 +55,7 @@ This would create a multiple choice question. It requires a response between 10-
         "Red",
         "Blue
     ],
-    "validators":
+    "validators":{
        "min":1,
        "max":4,
        "required":true
