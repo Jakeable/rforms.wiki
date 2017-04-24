@@ -28,6 +28,10 @@ After you click it, you will be directed to Heroku to begin creating your app.
 
 Once the install screen loads, Heroku will ask you to enter a bunch of information. The only one that you need to worry about is "App Name (optional)". Enter a unique name here, and wait for Heroku to confirm that the name is available. This name will show up on your dashboard on Heroku, and more importantly it will be your app's subdomain. Keep this tab open in the background for now.
 
+![This is what the page should look like after you are done with this step](http://i.imgur.com/w6krtHu.png)
+
+<sup>This is what the page should look like after you are done with this step</sup>
+
 ## 5. Make reddit OAuth Apps
 
 Open a new tab and login to reddit, and navigate to the ["apps" section of preferences](https://www.reddit.com/prefs/apps). You'll be making 2 apps here. Click the "create another app..." button to get started. 
@@ -41,7 +45,9 @@ This will be the OAuth app that users use to login. In the documentation, and el
 * **about url:** put a valid URL that users can use to find out more about the form (e.g. if this form was for r/AskReddit, you may put "https://www.reddit.com/r/AskReddit. if there was a specific announcement post about the form, you would link that).
 * **redirect uri:** must match this format exactly: `https://{app_name}.herokuapp.com/callback`. Replace `{app_name}` with what you entered as the app name on Heroku.
 
-![this is a screenshot of what the frontend app will look like]()
+![this is a screenshot of what the frontend app will look like](http://i.imgur.com/6YPrDoi.png)
+
+<sup>this is a screenshot of what the frontend app will look like</sup>
 
 click "create app"
 
@@ -49,14 +55,22 @@ click "create app"
 
 After you click create app, a frontend application will be created. The form to create an app remains with all the same data though. Simply change the type from "web app" to "script" and submit. Users won't be looking at any of the info here, so it doesn't matter that it's the same as the frontend. You may want to modify the title field, though, to include "backend" so you don't get the two apps confused. After the app is created, type in the bot's username to the "add developer" box and add it (this is important).
 
-![this is a screenshot of what the backend app will look like]()
+![this is a screenshot of what the backend app will look like](http://i.imgur.com/mFkBDoc.png)
+
+<sup>this is a screenshot of what the backend app will look like</sup>
 
 
 ## 6. Enter config values into Heroku
 
 Go back to the Heroku tab, and we're going to enter some data now. Below is a table containing all of the different config values, and where they come from.
 
+![frontend](http://i.imgur.com/uxNcvBz.png)
 
+<sup>the frontend app</sup>
+
+![backend](http://i.imgur.com/MBCuFcE.png)
+
+<sup>the backend app</app>
 
 |config variable|location or value|
 |:--|:--|
@@ -92,6 +106,10 @@ function fetch() {
 ```
 
 Save the script. Then click the button that looks like a clock in the top pane. Click the button to create a new trigger. Then, set the dropdowns to have the following values: "fetch", "Time-driven", "Minutes timer", "Every 5 minutes". This means that the script will execute every 15 minutes. If needed, this can be adjusted to be more frequent. Click save, and you're done with this. 
+
+![It should look like this](http://i.imgur.com/YO5rupS.png)
+
+<sup>It should look like this</sup>
 
 This script is necessary for two reasons:
 
