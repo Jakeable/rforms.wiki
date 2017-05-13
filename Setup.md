@@ -101,7 +101,7 @@ You'll need a Google account to do this. After logging in, go to https://script.
 function fetch() {
   var domain = "YOUR_DOMAIN_HERE";
   var key = "API_KEY";
-  UrlFetchApp.fetch(domain + "/process?key=" + key);
+  UrlFetchApp.fetch(domain + "/api/process?key=" + key);
 }
 ```
 
